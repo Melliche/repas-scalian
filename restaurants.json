@@ -1,0 +1,157 @@
+[
+  {
+    "id": "coquille",
+    "name": "Coquille",
+    "cuisine": "Bistronomique · cuisine française moderne",
+    "site": "https://www.coquille-rennes.fr/restaurants-coquille-rennes-cesson/",
+    "domain": "coquille-rennes.fr",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=7+rue+de+Rennes%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
+    "minutes": "6–9 min",
+    "budget": "25–35 €",
+    "photos": [
+      {
+        "url": "https://cdn.thefork.com/tf-lab/image/upload/w_500%2Ch_500%2Cc_fill%2Cq_auto%2Cf_jpg/restaurant/3611372b-52bc-4a3a-b599-ffb375de5b00/5716bcb7-2d5f-4761-b22b-df1c6971c10d.jpg",
+        "alt": "Cuisine de Coquille"
+      },
+      {
+        "url": "https://cdn.thefork.com/tf-lab/image/upload/w_500%2Ch_500%2Cc_fill%2Cq_auto%2Cf_jpg/restaurant/3611372b-52bc-4a3a-b599-ffb375de5b00/602d0791-5b74-411d-8901-9542480805e6.jpg",
+        "alt": "Cuisine de Coquille"
+      },
+      {
+        "url": "https://cdn.thefork.com/tf-lab/image/upload/w_500%2Ch_500%2Cc_fill%2Cq_auto%2Cf_jpg/restaurant/3611372b-52bc-4a3a-b599-ffb375de5b00/83731db1-5f59-41e0-9955-800d7802f910.jpg",
+        "alt": "Cuisine de Coquille"
+      }
+    ],
+    "dishes": [
+      "Cuisine de saison",
+      "Assiettes créatives",
+      "Desserts maison"
+    ]
+  },
+  {
+    "id": "maria",
+    "name": "Pizzeria Maria",
+    "cuisine": "Pizzeria · trattoria italienne",
+    "site": "https://pizzeria-maria.fr/",
+    "domain": "pizzeria-maria.fr",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=31+cours+de+la+Vilaine%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
+    "minutes": "7–10 min",
+    "budget": "25–35 €",
+    "photos": [
+      {
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/2a/e5/f2/pizza.jpg?h=-1&s=1&w=1100",
+        "alt": "Pizza à la burrata"
+      },
+      {
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/2a/e5/f5/salle-etage.jpg?h=1200&s=1&w=1200",
+        "alt": "Salle de Pizzeria Maria",
+        "alternatives": [
+          "https://pizzeria-maria.fr/assets/images/cuisine-italienne-cesson-sevigne-5.webp"
+        ]
+      },
+      {
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/2a/e5/f7/salle-vue-sur-la-ribiere.jpg?h=-1&s=1&w=1200",
+        "alt": "Salle avec vue sur la Vilaine",
+        "alternatives": [
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/2a/e5/f6/terrasse.jpg?h=500&s=1&w=900"
+        ]
+      }
+    ],
+    "dishes": [
+      "Pizzas artisanales",
+      "Risottos",
+      "Pâtes italiennes"
+    ]
+  },
+  {
+    "id": "aviateurs",
+    "name": "Les Aviateurs",
+    "cuisine": "Brasserie · grillades au feu de bois",
+    "site": "https://lesaviateurs-rennes.com/",
+    "domain": "lesaviateurs-rennes.com",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=40+rue+de+Bray%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
+    "minutes": "8–13 min",
+    "budget": "25–35 €",
+    "photos": [
+      {
+        "url": "https://lesaviateurs-rennes.com/assets/images/burger-a-emporter-cesson-sevigne-9731818.webp",
+        "alt": "Cuisine de Les Aviateurs"
+      },
+      {
+        "url": "https://lesaviateurs-rennes.com/assets/images/burger-a-emporter-cesson-sevigne-8880019.webp",
+        "alt": "Cuisine de Les Aviateurs"
+      },
+      {
+        "url": "https://lesaviateurs-rennes.com/assets/images/dejeuner-professionnel-cesson-sevigne-5126335.webp",
+        "alt": "Cuisine de Les Aviateurs"
+      },
+      {
+        "url": "https://lesaviateurs-rennes.com/assets/images/brasserie-cesson-sevigne-7735455.webp",
+        "alt": "Cuisine de Les Aviateurs"
+      }
+    ],
+    "dishes": [
+      "Grillades au feu de bois",
+      "Burgers",
+      "Salades"
+    ]
+  },
+  {
+    "id": "hublais",
+    "name": "La Hublais",
+    "cuisine": "Crêperie bretonne · cuisine du terroir",
+    "site": "https://www.lahublais.com/",
+    "domain": "lahublais.com",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=28+rue+de+Rennes%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
+    "minutes": "5–9 min",
+    "budget": "20–30 €",
+    "photos": [
+      {
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/79/00/9c/caption.jpg?h=1200&s=1&w=1200",
+        "alt": "Cuisine de La Hublais"
+      },
+      {
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/39/ec/b1/en-petite-degustation.jpg?h=500&s=1&w=900",
+        "alt": "Cuisine de La Hublais"
+      },
+      {
+        "url": "https://www.tourisme-rennes.com/voy_content/uploads/2023/08/creperie-la-hublais-cesson-sevigne-2437.jpg",
+        "alt": "Salle de La Hublais"
+      }
+    ],
+    "dishes": [
+      "Galettes bretonnes",
+      "Crêpes sucrées",
+      "Grillades"
+    ]
+  },
+  {
+    "id": "riv",
+    "name": "RIV",
+    "cuisine": "Guinguette · cuisine du marché",
+    "site": "https://www.riv-cesson.fr/",
+    "domain": "riv-cesson.fr",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=2A+rue+de+Paris%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
+    "minutes": "8–12 min",
+    "budget": "25–35 €",
+    "photos": [
+      {
+        "url": "https://www.riv-cesson.fr/",
+        "alt": "Plat de RIV, haricots et framboises"
+      },
+      {
+        "url": "https://www.riv-cesson.fr/",
+        "alt": "Plat de RIV, viande et légumes"
+      },
+      {
+        "url": "https://www.riv-cesson.fr/",
+        "alt": "Dessert au chocolat de RIV"
+      }
+    ],
+    "dishes": [
+      "Cuisine du marché",
+      "Plats du jour",
+      "Tapas à partager"
+    ]
+  }
+]
