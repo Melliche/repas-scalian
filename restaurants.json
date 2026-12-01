@@ -6,7 +6,7 @@
     "site": "https://www.coquille-rennes.fr/restaurants-coquille-rennes-cesson/",
     "domain": "coquille-rennes.fr",
     "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=7+rue+de+Rennes%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
-    "minutes": "6–9 min",
+    "minutes": "6 min",
     "budget": "25–35 €",
     "photos": [
       {
@@ -35,7 +35,7 @@
     "site": "https://pizzeria-maria.fr/",
     "domain": "pizzeria-maria.fr",
     "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=31+cours+de+la+Vilaine%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
-    "minutes": "7–10 min",
+    "minutes": "6 min",
     "budget": "25–35 €",
     "photos": [
       {
@@ -64,32 +64,32 @@
     ]
   },
   {
-    "id": "closerie",
-    "name": "La Closerie",
-    "cuisine": "Brasserie bistronomique · cuisine de saison",
-    "site": "https://lacloseriederennes.com/",
-    "domain": "lacloseriederennes.com",
-    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=34+place+des+Lices%2C+Rennes&travelmode=driving",
-    "minutes": "18 min",
-    "budget": "40 €",
+    "id": "hublais",
+    "name": "La Hublais",
+    "cuisine": "Crêperie bretonne · cuisine du terroir",
+    "site": "https://www.lahublais.com/",
+    "domain": "lahublais.com",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=28+rue+de+Rennes%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
+    "minutes": "5 min",
+    "budget": "20–30 €",
     "photos": [
       {
-        "url": "https://lacloseriederennes.com/assets/images/restaurant-terrasse-rennes-8678633.webp",
-        "alt": "Assiette bistronomique de La Closerie"
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/79/00/9c/caption.jpg?h=1200&s=1&w=1200",
+        "alt": "Cuisine de La Hublais"
       },
       {
-        "url": "https://www.agencealto.com/images/galeries/365_la-closerie-restaurant-place-des-lices-rennes-agence-alto-architecture-dinterieur.jpg",
-        "alt": "Salle aux banquettes bleues de La Closerie"
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/39/ec/b1/en-petite-degustation.jpg?h=500&s=1&w=900",
+        "alt": "Cuisine de La Hublais"
       },
       {
-        "url": "https://www.tourisme-rennes.com/voy_content/uploads/2024/06/la-closerie-kathleen-junion-3-5549.jpg",
-        "alt": "Filet de bar de La Closerie"
+        "url": "https://www.tourisme-rennes.com/voy_content/uploads/2023/08/creperie-la-hublais-cesson-sevigne-2437.jpg",
+        "alt": "Salle de La Hublais"
       }
     ],
     "dishes": [
-      "Cuisine française de saison",
-      "Poissons à la carte",
-      "Options végétariennes"
+      "Galettes bretonnes",
+      "Crêpes sucrées",
+      "Grillades"
     ]
   },
   {
@@ -122,42 +122,13 @@
     ]
   },
   {
-    "id": "hublais",
-    "name": "La Hublais",
-    "cuisine": "Crêperie bretonne · cuisine du terroir",
-    "site": "https://www.lahublais.com/",
-    "domain": "lahublais.com",
-    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=28+rue+de+Rennes%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
-    "minutes": "5–9 min",
-    "budget": "20–30 €",
-    "photos": [
-      {
-        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/79/00/9c/caption.jpg?h=1200&s=1&w=1200",
-        "alt": "Cuisine de La Hublais"
-      },
-      {
-        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/39/ec/b1/en-petite-degustation.jpg?h=500&s=1&w=900",
-        "alt": "Cuisine de La Hublais"
-      },
-      {
-        "url": "https://www.tourisme-rennes.com/voy_content/uploads/2023/08/creperie-la-hublais-cesson-sevigne-2437.jpg",
-        "alt": "Salle de La Hublais"
-      }
-    ],
-    "dishes": [
-      "Galettes bretonnes",
-      "Crêpes sucrées",
-      "Grillades"
-    ]
-  },
-  {
     "id": "riv",
     "name": "RIV",
     "cuisine": "Guinguette · cuisine du marché",
     "site": "https://www.riv-cesson.fr/",
     "domain": "riv-cesson.fr",
     "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=2A+rue+de+Paris%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
-    "minutes": "8–12 min",
+    "minutes": "11 min",
     "budget": "25–35 €",
     "photos": [
       {
@@ -177,6 +148,35 @@
       "Cuisine du marché",
       "Plats du jour",
       "Tapas à partager"
+    ]
+  },
+  {
+    "id": "closerie",
+    "name": "La Closerie",
+    "cuisine": "Brasserie bistronomique · cuisine de saison",
+    "site": "https://lacloseriederennes.com/",
+    "domain": "lacloseriederennes.com",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=34+place+des+Lices%2C+Rennes&travelmode=driving",
+    "minutes": "18 min",
+    "budget": "40 €",
+    "photos": [
+      {
+        "url": "https://lacloseriederennes.com/assets/images/restaurant-terrasse-rennes-8678633.webp",
+        "alt": "Assiette bistronomique de La Closerie"
+      },
+      {
+        "url": "https://www.agencealto.com/images/galeries/365_la-closerie-restaurant-place-des-lices-rennes-agence-alto-architecture-dinterieur.jpg",
+        "alt": "Salle aux banquettes bleues de La Closerie"
+      },
+      {
+        "url": "https://www.tourisme-rennes.com/voy_content/uploads/2024/06/la-closerie-kathleen-junion-3-5549.jpg",
+        "alt": "Filet de bar de La Closerie"
+      }
+    ],
+    "dishes": [
+      "Cuisine française de saison",
+      "Poissons à la carte",
+      "Options végétariennes"
     ]
   }
 ]
