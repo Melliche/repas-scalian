@@ -64,36 +64,61 @@
     ]
   },
   {
-    "id": "aviateurs",
-    "name": "Les Aviateurs",
-    "cuisine": "Brasserie · grillades au feu de bois",
-    "site": "https://lesaviateurs-rennes.com/",
-    "domain": "lesaviateurs-rennes.com",
-    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=40+rue+de+Bray%2C+Cesson-S%C3%A9vign%C3%A9&travelmode=driving",
-    "minutes": "8–13 min",
-    "budget": "25–35 €",
+    "id": "closerie",
+    "name": "La Closerie",
+    "cuisine": "Brasserie bistronomique · cuisine de saison",
+    "site": "https://lacloseriederennes.com/",
+    "domain": "lacloseriederennes.com",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=34+place+des+Lices%2C+Rennes&travelmode=driving",
+    "minutes": "18 min",
+    "budget": "40 €",
     "photos": [
       {
-        "url": "https://lesaviateurs-rennes.com/assets/images/burger-a-emporter-cesson-sevigne-9731818.webp",
-        "alt": "Cuisine de Les Aviateurs"
+        "url": "https://lacloseriederennes.com/assets/images/restaurant-terrasse-rennes-8678633.webp",
+        "alt": "Assiette bistronomique de La Closerie"
       },
       {
-        "url": "https://lesaviateurs-rennes.com/assets/images/burger-a-emporter-cesson-sevigne-8880019.webp",
-        "alt": "Cuisine de Les Aviateurs"
+        "url": "https://www.agencealto.com/images/galeries/365_la-closerie-restaurant-place-des-lices-rennes-agence-alto-architecture-dinterieur.jpg",
+        "alt": "Salle aux banquettes bleues de La Closerie"
       },
       {
-        "url": "https://lesaviateurs-rennes.com/assets/images/dejeuner-professionnel-cesson-sevigne-5126335.webp",
-        "alt": "Cuisine de Les Aviateurs"
-      },
-      {
-        "url": "https://lesaviateurs-rennes.com/assets/images/brasserie-cesson-sevigne-7735455.webp",
-        "alt": "Cuisine de Les Aviateurs"
+        "url": "https://www.tourisme-rennes.com/voy_content/uploads/2024/06/la-closerie-kathleen-junion-3-5549.jpg",
+        "alt": "Filet de bar de La Closerie"
       }
     ],
     "dishes": [
-      "Grillades au feu de bois",
-      "Burgers",
-      "Salades"
+      "Cuisine française de saison",
+      "Poissons à la carte",
+      "Options végétariennes"
+    ]
+  },
+  {
+    "id": "basilico",
+    "name": "Il Basilico",
+    "cuisine": "Pizzeria · cuisine italienne",
+    "site": "https://www.ilbasilico.fr/",
+    "domain": "ilbasilico.fr",
+    "route": "https://www.google.com/maps/dir/?api=1&origin=2+rue+Antoine+Becquerel%2C+Rennes&destination=25+avenue+Jean+Janvier%2C+Rennes&travelmode=driving",
+    "minutes": "15 min",
+    "budget": "20–30 €",
+    "photos": [
+      {
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/94/c1/f2/photo0jpg.jpg?w=1000&h=-1&s=1",
+        "alt": "Pizzas servies chez Il Basilico"
+      },
+      {
+        "url": "https://www.tourisme-rennes.com/voy_content/uploads/2023/08/il-basilico-rennes-avril-2019-1102.jpg",
+        "alt": "Salle du restaurant Il Basilico"
+      },
+      {
+        "url": "https://www.ilbasilico.fr/wp-content/uploads/2021/05/DSC_0271-scaled.jpg",
+        "alt": "Linguine au pesto et aux tomates chez Il Basilico"
+      }
+    ],
+    "dishes": [
+      "Pizzas",
+      "Linguine",
+      "Lasagnes"
     ]
   },
   {
